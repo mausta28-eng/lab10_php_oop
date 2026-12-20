@@ -1,3 +1,46 @@
+# Praktikum Pemrograman Web 10, 11, dan 12
+
+Repository ini berisi hasil pengerjaan Praktikum Pemrograman Web menggunakan PHP, MySQL, HTML, CSS, dan JavaScript.
+
+## Identitas
+
+- Nama: Eka Maulana Prasetia
+- Mata Kuliah: Pemrograman Web
+- Project: Lab10 PHP OOP
+
+---
+
+# Praktikum 10 — PHP Object Oriented Programming
+
+## Tujuan
+Mempelajari konsep Object Oriented Programming (OOP) menggunakan PHP.
+
+## Materi
+- Pengenalan class dan object.
+- Property dan method.
+- Constructor.
+- Encapsulation.
+- Koneksi database menggunakan MySQLi.
+- Operasi CRUD data.
+
+## Screenshot Praktikum 10
+
+<!-- Masukkan screenshot Praktikum 10 di bagian ini -->
+
+---
+
+# Praktikum 11 — Autentikasi dan Manajemen Sesi
+
+## Tujuan
+Menerapkan sistem autentikasi pengguna dan pembatasan hak akses menggunakan PHP Session.
+
+## Fitur
+- Registrasi pengguna.
+- Login dan logout.
+- Password hashing.
+- Manajemen session.
+- Dashboard pengguna.
+- Pembatasan akses berdasarkan role user dan admin.
 
 ## Screenshot Praktikum 11
 
@@ -16,9 +59,60 @@
 ### 5. Pengujian Role Admin
 ![Role Admin](screenshot/05-role-admin.png)
 
-## Kesimpulan
+## Kesimpulan Praktikum 11
 
-Praktikum 11 berhasil menerapkan autentikasi dan manajemen sesi PHP. 
-Fitur yang dibuat meliputi registrasi, login, logout, session, 
-password hashing, dashboard, serta pembatasan hak akses 
-berdasarkan role user dan admin.
+Praktikum 11 berhasil menerapkan autentikasi dan manajemen sesi PHP. Fitur yang dibuat meliputi registrasi, login, logout, session, password hashing, dashboard, serta pembatasan hak akses berdasarkan role user dan admin.
+
+---
+
+# Praktikum 12 — REST API dan Fetch API
+
+## Tujuan
+Mempelajari cara membuat REST API menggunakan PHP dan mengambil serta mengelola data menggunakan Fetch API JavaScript tanpa reload halaman secara manual.
+
+## Teknologi
+- PHP
+- MySQL
+- JavaScript
+- Fetch API
+- JSON
+- XAMPP
+
+## Fitur yang Dibuat
+
+1. **GET** — Mengambil dan menampilkan data artikel.
+2. **POST** — Menambahkan artikel baru.
+3. **PUT** — Memperbarui data artikel.
+4. **DELETE** — Menghapus artikel.
+
+## Screenshot Praktikum 12
+
+### 1. Pengujian API GET
+![API GET](screenshot/06-api-get-json.png.png)
+
+### 2. Menampilkan Data Artikel dengan Fetch API
+![Fetch API GET](screenshot/07-fetch-api-get.png.png)
+
+### 3. Menambahkan Artikel dengan Fetch API
+![Fetch API POST](screenshot/08-fetch-api-post.png.png)
+
+### 4. Data Artikel Berhasil Disimpan ke Database
+![Data Database](screenshot/09-data-post-database.png.png)
+
+### 5. Mengubah Artikel dengan Fetch API PUT
+![Fetch API PUT](screenshot/10-fetch-put-delete.png.png)
+
+### 6. Menghapus Artikel dengan Fetch API DELETE
+![Fetch API DELETE](screenshot/11-fetch-api-delete.png.png)
+
+## Kesimpulan Praktikum 12
+
+Praktikum 12 berhasil menerapkan REST API menggunakan PHP dan Fetch API JavaScript. Pengujian dilakukan melalui metode GET, POST, PUT, dan DELETE. Data artikel dapat diambil, ditambahkan, diperbarui, dan dihapus melalui API dengan format JSON.
+
+---
+
+# Kesimpulan Keseluruhan
+
+Melalui Praktikum 10, 11, dan 12, saya mempelajari pengembangan aplikasi web menggunakan PHP dan MySQL. Materi yang dipelajari meliputi pemrograman berorientasi objek, autentikasi pengguna, manajemen session, REST API, serta penggunaan Fetch API JavaScript untuk mengelola data secara dinamis.
+
+Repository ini dibuat sebagai dokumentasi hasil pembelajaran dan pengerjaan praktikum Pemrograman Web.

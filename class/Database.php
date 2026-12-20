@@ -1,3 +1,4 @@
+
 <?php
 class Database
 {
@@ -53,7 +54,7 @@ class Database
         return $stmt->execute();
     }
 
-    // Mencari akun berdasarkan email untuk proses login dan validasi registrasi.
+    // Mencari akun berdasarkan email.
     public function findUserByEmail($email)
     {
         $stmt = $this->conn->prepare(
@@ -66,7 +67,7 @@ class Database
         return $result->fetch_assoc() ?: null;
     }
 
-    // Menyimpan akun baru. Password yang diterima sudah berupa hash.
+    // Menyimpan akun baru.
     public function registerUser($nama, $email, $passwordHash)
     {
         $role = "user";
@@ -75,6 +76,52 @@ class Database
              VALUES (?, ?, ?, ?)"
         );
         $stmt->bind_param("ssss", $nama, $email, $passwordHash, $role);
+        return $stmt->execute();
+    }
+
+    // Mengambil semua artikel dari database.
+    public function getAllArticles()
+    {
+        $result = $this->conn->query(
+            "SELECT id, judul, isi FROM artikel ORDER BY id DESC"
+        );
+
+        return $result->fetch_all(MYSQLI_ASSOC);
+    }
+
+    // Menambahkan artikel baru ke database.
+    public function insertArticle($judul, $isi)
+    {
+        $stmt = $this->conn->prepare(
+            "INSERT INTO artikel (judul, isi) VALUES (?, ?)"
+        );
+
+        $stmt->bind_param("ss", $judul, $isi);
+
+        return $stmt->execute();
+    }
+
+    // Mengubah artikel berdasarkan ID.
+    public function updateArticle($id, $judul, $isi)
+    {
+        $stmt = $this->conn->prepare(
+            "UPDATE artikel SET judul = ?, isi = ? WHERE id = ?"
+        );
+
+        $stmt->bind_param("ssi", $judul, $isi, $id);
+
+        return $stmt->execute();
+    }
+
+    // Menghapus artikel berdasarkan ID.
+    public function deleteArticle($id)
+    {
+        $stmt = $this->conn->prepare(
+            "DELETE FROM artikel WHERE id = ?"
+        );
+
+        $stmt->bind_param("i", $id);
+
         return $stmt->execute();
     }
 
