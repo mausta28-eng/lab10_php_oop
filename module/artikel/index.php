@@ -23,5 +23,3 @@
         </tr>
     </tbody>
 </table>
-
-<script src="/lab10_php_oop/assets/js/artikel-api.js"></script>

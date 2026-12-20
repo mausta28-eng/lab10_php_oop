@@ -4,5 +4,9 @@
 
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/main
     RewriteRule ^(.*)$ index.php/$1 [QSA,L]
 </IfModule>
